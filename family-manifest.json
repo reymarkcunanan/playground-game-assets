@@ -1,0 +1,268 @@
+{
+  "atlas": "PocketQuest-NewFamilies-V2-Atlas.JPEG",
+  "atlasDimensions": [
+    2048,
+    1024
+  ],
+  "grid": [
+    4,
+    2
+  ],
+  "models": [
+    {
+      "speciesId": "sporecap",
+      "displayName": "Sporecap",
+      "model": "PocketQuest-Sporecap-V2.glb",
+      "sourceRig": "Mushroom",
+      "regionSuggested": "Meadow Route",
+      "elementSuggested": "Leaf",
+      "targetHeight": 0.76,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        0,
+        0
+      ],
+      "triangleCount": 7808,
+      "joints": 5,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Idle_Alt",
+        "Roar",
+        "Victory",
+        "Elemental"
+      ],
+      "animationNotes": "Walk reused for Run (speed-adjust playback).",
+      "sizeBytes": 336920,
+      "sha256": "bc9973d68955caf78dc6374ae96a7d80f54c918ab88866976dfac76f62a5282c"
+    },
+    {
+      "speciesId": "meadow_wisp",
+      "displayName": "MeadowWisp",
+      "model": "PocketQuest-MeadowWisp-V2.glb",
+      "sourceRig": "Ghost",
+      "regionSuggested": "Meadow Route",
+      "elementSuggested": "Leaf",
+      "targetHeight": 0.7,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        1,
+        0
+      ],
+      "triangleCount": 2286,
+      "joints": 7,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Idle_Alt",
+        "Roar",
+        "Victory",
+        "Elemental"
+      ],
+      "animationNotes": "Walk reused for Run (speed-adjust playback).",
+      "sizeBytes": 166156,
+      "sha256": "84a5fde47bfbd5f59c4e523f58f3c112c9fdaeb50490e265d2d435f407a5552b"
+    },
+    {
+      "speciesId": "sandclaw",
+      "displayName": "Sandclaw",
+      "model": "PocketQuest-Sandclaw-V2.glb",
+      "sourceRig": "Crab",
+      "regionSuggested": "Coral Cove",
+      "elementSuggested": "Water",
+      "targetHeight": 0.65,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        2,
+        0
+      ],
+      "triangleCount": 3520,
+      "joints": 7,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Idle_Alt",
+        "Roar",
+        "Victory",
+        "Elemental"
+      ],
+      "animationNotes": "Walk reused for Run (speed-adjust playback).",
+      "sizeBytes": 211956,
+      "sha256": "3f367caaa1f76cfd879491c08dbf33f76479bafe4f4186ada7e00de659012f6b"
+    },
+    {
+      "speciesId": "cactibloom",
+      "displayName": "Cactibloom",
+      "model": "PocketQuest-Cactibloom-V2.glb",
+      "sourceRig": "Cactus",
+      "regionSuggested": "Amber Canyon",
+      "elementSuggested": "Earth",
+      "targetHeight": 0.85,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        3,
+        0
+      ],
+      "triangleCount": 3164,
+      "joints": 7,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Idle_Alt",
+        "Roar",
+        "Victory",
+        "Elemental"
+      ],
+      "animationNotes": "Walk reused for Run (speed-adjust playback).",
+      "sizeBytes": 197148,
+      "sha256": "0e072a8f9be0088212c823879c9c88389ac45296918081c70907856e6b075a79"
+    },
+    {
+      "speciesId": "frostfin",
+      "displayName": "Frostfin",
+      "model": "PocketQuest-Frostfin-V2.glb",
+      "sourceRig": "Penguin",
+      "regionSuggested": "Frostpine Woods",
+      "elementSuggested": "Ice",
+      "targetHeight": 0.78,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        0,
+        1
+      ],
+      "triangleCount": 3668,
+      "joints": 6,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Idle_Alt",
+        "Roar",
+        "Victory",
+        "Elemental"
+      ],
+      "animationNotes": "Walk reused for Run (speed-adjust playback).",
+      "sizeBytes": 209296,
+      "sha256": "cadbd9e9435bd5266ff3413e6f2be3161c7ed69f4cdb48d8bdf141f178dcd13c"
+    },
+    {
+      "speciesId": "stormbat",
+      "displayName": "Stormbat",
+      "model": "PocketQuest-Stormbat-V2.glb",
+      "sourceRig": "Bat",
+      "regionSuggested": "Stormspire Ruins",
+      "elementSuggested": "Volt",
+      "targetHeight": 0.68,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        1,
+        1
+      ],
+      "triangleCount": 4944,
+      "joints": 15,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump"
+      ],
+      "animationNotes": "Idle/Walk/Run/Jump use original flying cycle; use flight movement on ground routes.",
+      "sizeBytes": 300000,
+      "sha256": "aacb37059f95bd43f5a1a33ced9598f16fd8a0b93a177d66fdd04593a38a3f1c"
+    },
+    {
+      "speciesId": "thunderhorn",
+      "displayName": "Thunderhorn",
+      "model": "PocketQuest-Thunderhorn-V2.glb",
+      "sourceRig": "Bull",
+      "regionSuggested": "Stormspire Ruins",
+      "elementSuggested": "Volt",
+      "targetHeight": 1.15,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        2,
+        1
+      ],
+      "triangleCount": 7788,
+      "joints": 42,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump",
+        "Eat",
+        "Idle_Alt",
+        "Elemental"
+      ],
+      "animationNotes": "Original gallop used for Run.",
+      "sizeBytes": 858548,
+      "sha256": "08613f16a8d6b5b33da623073d8c2a911bf35aa863b5434e4370e3352332b93a"
+    },
+    {
+      "speciesId": "emberdrake",
+      "displayName": "Emberdrake",
+      "model": "PocketQuest-Emberdrake-V2.glb",
+      "sourceRig": "YellowDragon",
+      "regionSuggested": "Embercrag Peak",
+      "elementSuggested": "Fire",
+      "targetHeight": 0.9,
+      "rotationYDeg": 180,
+      "groundOffsetY": 0,
+      "atlasCell": [
+        3,
+        1
+      ],
+      "triangleCount": 5152,
+      "joints": 17,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Attack",
+        "Hurt",
+        "Defeat",
+        "Jump"
+      ],
+      "animationNotes": "Idle/Walk/Run/Jump use original flying cycle; use flight movement on ground routes.",
+      "sizeBytes": 317620,
+      "sha256": "363fb0d1ca2e96744198361ce89b62c2c9e801d6fce4636858faee7b04367184"
+    }
+  ]
+}
