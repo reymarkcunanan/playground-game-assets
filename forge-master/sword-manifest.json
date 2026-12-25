@@ -311,6 +311,322 @@
           "column": 5
         }
       ]
+    },
+    {
+      "rarity": "rare",
+      "file": "swords-rare.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 6,
+      "rows": 4,
+      "columnEdges": [
+        0,
+        209,
+        418,
+        627,
+        836,
+        1045,
+        1254
+      ],
+      "rowEdges": [
+        0,
+        300,
+        610,
+        905,
+        1254
+      ],
+      "alphaDiscardBelow": 16,
+      "orientation": "blade-up",
+      "sprites": [
+        {
+          "id": "rare-01",
+          "name": "Mithril Oath",
+          "row": 0,
+          "column": 0,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-02",
+          "name": "Frostbite",
+          "row": 0,
+          "column": 1,
+          "rect": {
+            "x": 209,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-03",
+          "name": "Thunderlash",
+          "row": 0,
+          "column": 2,
+          "rect": {
+            "x": 418,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-04",
+          "name": "Emerald Oath",
+          "row": 0,
+          "column": 3,
+          "rect": {
+            "x": 627,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-05",
+          "name": "Sapphire Edge",
+          "row": 0,
+          "column": 4,
+          "rect": {
+            "x": 836,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-06",
+          "name": "Mooncrest",
+          "row": 0,
+          "column": 5,
+          "rect": {
+            "x": 1045,
+            "y": 0,
+            "width": 209,
+            "height": 300
+          }
+        },
+        {
+          "id": "rare-07",
+          "name": "Dusk Serpent",
+          "row": 1,
+          "column": 0,
+          "rect": {
+            "x": 0,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-08",
+          "name": "Tideglass",
+          "row": 1,
+          "column": 1,
+          "rect": {
+            "x": 209,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-09",
+          "name": "Amberflame",
+          "row": 1,
+          "column": 2,
+          "rect": {
+            "x": 418,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-10",
+          "name": "Icebreaker",
+          "row": 1,
+          "column": 3,
+          "rect": {
+            "x": 627,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-11",
+          "name": "Moon Needle",
+          "row": 1,
+          "column": 4,
+          "rect": {
+            "x": 836,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-12",
+          "name": "Tidebreaker",
+          "row": 1,
+          "column": 5,
+          "rect": {
+            "x": 1045,
+            "y": 300,
+            "width": 209,
+            "height": 310
+          }
+        },
+        {
+          "id": "rare-13",
+          "name": "Stormfang",
+          "row": 2,
+          "column": 0,
+          "rect": {
+            "x": 0,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-14",
+          "name": "Rosemetal",
+          "row": 2,
+          "column": 1,
+          "rect": {
+            "x": 209,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-15",
+          "name": "Jadewind",
+          "row": 2,
+          "column": 2,
+          "rect": {
+            "x": 418,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-16",
+          "name": "Silver Anvil",
+          "row": 2,
+          "column": 3,
+          "rect": {
+            "x": 627,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-17",
+          "name": "Amethyst Shard",
+          "row": 2,
+          "column": 4,
+          "rect": {
+            "x": 836,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-18",
+          "name": "Copperstar",
+          "row": 2,
+          "column": 5,
+          "rect": {
+            "x": 1045,
+            "y": 610,
+            "width": 209,
+            "height": 295
+          }
+        },
+        {
+          "id": "rare-19",
+          "name": "Fang of Ash",
+          "row": 3,
+          "column": 0,
+          "rect": {
+            "x": 0,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        },
+        {
+          "id": "rare-20",
+          "name": "Glacierblade",
+          "row": 3,
+          "column": 1,
+          "rect": {
+            "x": 209,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        },
+        {
+          "id": "rare-21",
+          "name": "Aquamarine Crescent",
+          "row": 3,
+          "column": 2,
+          "rect": {
+            "x": 418,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        },
+        {
+          "id": "rare-22",
+          "name": "Starlit Edge",
+          "row": 3,
+          "column": 3,
+          "rect": {
+            "x": 627,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        },
+        {
+          "id": "rare-23",
+          "name": "Winterrune",
+          "row": 3,
+          "column": 4,
+          "rect": {
+            "x": 836,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        },
+        {
+          "id": "rare-24",
+          "name": "Crystalheart",
+          "row": 3,
+          "column": 5,
+          "rect": {
+            "x": 1045,
+            "y": 905,
+            "width": 209,
+            "height": 349
+          }
+        }
+      ]
     }
   ]
 }
