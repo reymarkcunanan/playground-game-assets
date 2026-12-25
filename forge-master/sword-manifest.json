@@ -156,6 +156,161 @@
           "column": 5
         }
       ]
+    },
+    {
+      "rarity": "uncommon",
+      "file": "swords-uncommon.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 6,
+      "rows": 4,
+      "orientation": "blade-up",
+      "sprites": [
+        {
+          "id": "uncommon-01",
+          "name": "Silverthorn",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "id": "uncommon-02",
+          "name": "Verdant Sentinel",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "id": "uncommon-03",
+          "name": "Kingsguard",
+          "row": 0,
+          "column": 2
+        },
+        {
+          "id": "uncommon-04",
+          "name": "Azure Edge",
+          "row": 0,
+          "column": 3
+        },
+        {
+          "id": "uncommon-05",
+          "name": "Goldleaf Blade",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "id": "uncommon-06",
+          "name": "Royal Sabre",
+          "row": 0,
+          "column": 5
+        },
+        {
+          "id": "uncommon-07",
+          "name": "Steelwarden",
+          "row": 1,
+          "column": 0
+        },
+        {
+          "id": "uncommon-08",
+          "name": "Laurelblade",
+          "row": 1,
+          "column": 1
+        },
+        {
+          "id": "uncommon-09",
+          "name": "Windcutter",
+          "row": 1,
+          "column": 2
+        },
+        {
+          "id": "uncommon-10",
+          "name": "Crown Cleaver",
+          "row": 1,
+          "column": 3
+        },
+        {
+          "id": "uncommon-11",
+          "name": "Emerald Crescent",
+          "row": 1,
+          "column": 4
+        },
+        {
+          "id": "uncommon-12",
+          "name": "Knight's Bane",
+          "row": 1,
+          "column": 5
+        },
+        {
+          "id": "uncommon-13",
+          "name": "Lion's Oath",
+          "row": 2,
+          "column": 0
+        },
+        {
+          "id": "uncommon-14",
+          "name": "Blueguard",
+          "row": 2,
+          "column": 1
+        },
+        {
+          "id": "uncommon-15",
+          "name": "Steel Oath",
+          "row": 2,
+          "column": 2
+        },
+        {
+          "id": "uncommon-16",
+          "name": "Silverleaf",
+          "row": 2,
+          "column": 3
+        },
+        {
+          "id": "uncommon-17",
+          "name": "Gilded Ward",
+          "row": 2,
+          "column": 4
+        },
+        {
+          "id": "uncommon-18",
+          "name": "Greenwatch",
+          "row": 2,
+          "column": 5
+        },
+        {
+          "id": "uncommon-19",
+          "name": "Serpent Edge",
+          "row": 3,
+          "column": 0
+        },
+        {
+          "id": "uncommon-20",
+          "name": "Wolfsbane",
+          "row": 3,
+          "column": 1
+        },
+        {
+          "id": "uncommon-21",
+          "name": "Royal Falchion",
+          "row": 3,
+          "column": 2
+        },
+        {
+          "id": "uncommon-22",
+          "name": "Twincrest",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "id": "uncommon-23",
+          "name": "Crimson Rivet",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "id": "uncommon-24",
+          "name": "Knight's Star",
+          "row": 3,
+          "column": 5
+        }
+      ]
     }
   ]
 }
