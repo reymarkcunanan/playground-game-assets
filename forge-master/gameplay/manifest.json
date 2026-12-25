@@ -1,0 +1,24 @@
+{
+  "version": "9.2",
+  "coordinateSystem": "Normalized x,y on original image, top-left origin. Points are initial art alignment guides; use one shared scene transform for image and overlays.",
+  "backgrounds": {
+    "preparation": {"file":"workbench.webp","width":941,"height":1672,"stockContact":[0.50,0.63]},
+    "heating": {"file":"furnace.webp","width":941,"height":1672,"stockContact":[0.50,0.59],"fireRegion":[0.16,0.38,0.67,0.25]},
+    "hammering": {"file":"hammering.webp","width":941,"height":1672,"anvilContact":[0.57,0.535],"anvilFaceX":[0.23,0.91]},
+    "quenching": {"file":"quenching.webp","width":941,"height":1672,"waterEntry":[0.50,0.53],"waterEllipse":{"cx":0.49,"cy":0.525,"rx":0.37,"ry":0.045},"frontRimY":0.57},
+    "reveal": {"file":"reveal.webp","width":941,"height":1672,"swordCenter":[0.50,0.38],"plinthTopY":0.77}
+  },
+  "sprites": {
+    "ingot":{"file":"ingot.webp","width":1440,"height":720,"contact":[0.50,0.83]},
+    "hammerHand":{"file":"hammer-hand.webp","width":1440,"height":480,"wristPivot":[0.31,0.48],"strikeFace":[0.93,0.94]},
+    "tongs":{"file":"tongs.webp","width":1440,"height":480,"jawCenter":[0.12,0.51],"pivot":[0.25,0.51]}
+  },
+  "notes": [
+    "Five backgrounds include their architectural and fixed props; do not overlay a duplicate anvil, barrel or flame illustration.",
+    "Fire is painted into the furnace background. Use subtle localized illumination until animated VFX are available.",
+    "The new sprites are transparent WebP; keep their native aspect ratios and anchor contact points, not image rectangles.",
+    "Use the existing blade transformation sprites and sword atlas until the next asset pack. No new blade blank is included.",
+    "Quench occlusion uses a waterline clip for immersed blade, with foreground rim if needed. Keep the original barrel visible.",
+    "Keep original game rules, scoring, rarity, player save, tutorial, title, cinematic and audio intact."
+  ]
+}
