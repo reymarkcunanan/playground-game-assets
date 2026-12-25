@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "game": "Forge Master: Legends of the Anvil",
+  "atlases": [
+    {
+      "rarity": "common",
+      "file": "swords-common.png",
+      "width": 1254,
+      "height": 1254,
+      "columns": 6,
+      "rows": 4,
+      "orientation": "blade-up",
+      "sprites": [
+        {
+          "id": "common-01",
+          "name": "Ironfang",
+          "row": 0,
+          "column": 0
+        },
+        {
+          "id": "common-02",
+          "name": "Militia Blade",
+          "row": 0,
+          "column": 1
+        },
+        {
+          "id": "common-03",
+          "name": "Recruit Broadblade",
+          "row": 0,
+          "column": 2
+        },
+        {
+          "id": "common-04",
+          "name": "Wanderer",
+          "row": 0,
+          "column": 3
+        },
+        {
+          "id": "common-05",
+          "name": "Rustbreaker",
+          "row": 0,
+          "column": 4
+        },
+        {
+          "id": "common-06",
+          "name": "Iron Sabre",
+          "row": 0,
+          "column": 5
+        },
+        {
+          "id": "common-07",
+          "name": "Watchman",
+          "row": 1,
+          "column": 0
+        },
+        {
+          "id": "common-08",
+          "name": "Ironleaf",
+          "row": 1,
+          "column": 1
+        },
+        {
+          "id": "common-09",
+          "name": "Needlepoint",
+          "row": 1,
+          "column": 2
+        },
+        {
+          "id": "common-10",
+          "name": "Foundry Blade",
+          "row": 1,
+          "column": 3
+        },
+        {
+          "id": "common-11",
+          "name": "River Cutter",
+          "row": 1,
+          "column": 4
+        },
+        {
+          "id": "common-12",
+          "name": "Roughsteel",
+          "row": 1,
+          "column": 5
+        },
+        {
+          "id": "common-13",
+          "name": "Bronze Ward",
+          "row": 2,
+          "column": 0
+        },
+        {
+          "id": "common-14",
+          "name": "Pikekeeper",
+          "row": 2,
+          "column": 1
+        },
+        {
+          "id": "common-15",
+          "name": "Guild Cleaver",
+          "row": 2,
+          "column": 2
+        },
+        {
+          "id": "common-16",
+          "name": "Oakleaf",
+          "row": 2,
+          "column": 3
+        },
+        {
+          "id": "common-17",
+          "name": "Iron Vow",
+          "row": 2,
+          "column": 4
+        },
+        {
+          "id": "common-18",
+          "name": "Guard Captain",
+          "row": 2,
+          "column": 5
+        },
+        {
+          "id": "common-19",
+          "name": "Jagged Iron",
+          "row": 3,
+          "column": 0
+        },
+        {
+          "id": "common-20",
+          "name": "Roadwarden",
+          "row": 3,
+          "column": 1
+        },
+        {
+          "id": "common-21",
+          "name": "Iron Hewing Blade",
+          "row": 3,
+          "column": 2
+        },
+        {
+          "id": "common-22",
+          "name": "Twinhorn",
+          "row": 3,
+          "column": 3
+        },
+        {
+          "id": "common-23",
+          "name": "Riveted Blade",
+          "row": 3,
+          "column": 4
+        },
+        {
+          "id": "common-24",
+          "name": "Stonebreaker",
+          "row": 3,
+          "column": 5
+        }
+      ]
+    }
+  ]
+}
